@@ -2,14 +2,14 @@
 
 <p align="center">
 B.Tech Artificial Intelligence &amp; Machine Learning, PES University EC Campus<br>
-C4GT DMP '26 Fellow at Piramal Swasthya · Founder of Khoj · Bengaluru, India
+C4GT DMP '26 Fellow at @PiramalSwasthya · Founder of Khoj · 📍Bengaluru, India
 </p>
 
 <p align="center">
 <a href="https://aarti-panchal.site">Portfolio</a> ·
 <a href="https://linkedin.com/in/aarti-panchal">LinkedIn</a> ·
-<a href="https://the-eka.vercel.app">Eka</a> ·
-<a href="https://www.khojapp.in">Khoj</a>
+<a href="https://x.com/AartiPanchal_01">X</a> ·
+<a href=https://dev.to/aarti-panchal01>dev.to</a>
 </p>
 
 <p align="center">
@@ -39,18 +39,6 @@ C4GT DMP '26 Fellow at Piramal Swasthya · Founder of Khoj · Bengaluru, India
 
 ---
 
-## Featured projects
-
-| Project | What it does | Stack |
-|---|---|---|
-| **[Eka](https://github.com/Aarti-panchal01/eka)** | Lifelong AI companion. Complexity-routed RAG so cheap questions never pay for deep retrieval, a learned LightGBM ranker that scores memories by usefulness rather than similarity (NDCG@3 0.947), a quality-gated synthetic data pipeline, and a published eval harness. Voice in English, Hindi and Kannada. [Live](https://the-eka.vercel.app) | FastAPI, React, Qdrant, LightGBM, Transformers, PEFT |
-| **[Helpline104-UI-NEXT](https://github.com/PSMRI/Helpline104-UI-NEXT)** | Angular 20 rebuild of India's 104 health helpline UI: auth, CTI telephony, SNOMED CT search, role workspaces. 50 merged PRs | Angular 20, TypeScript, ZardUI |
-| **[Khoj](https://github.com/Aarti-panchal01/khoj-2.0)** | Campus lost and found, live across 20+ Bengaluru campuses at [khojapp.in](https://www.khojapp.in) | React, Express, MongoDB, Cloudinary |
-| **[ARIA Agent](https://github.com/Aarti-panchal01/aria-agent)** | Autonomous research agent: 7-node LangGraph pipeline with a critic loop, replanning and vector memory | Python, LangGraph, Groq, Tavily, ChromaDB |
-| **[VerifiEd](https://github.com/Aarti-panchal01/verifi.ed)** | On-chain credential verification, proof of work on Algorand | Algorand, Smart Contracts, Node.js, React |
-
----
-
 ## Selected for
 
 ```
@@ -58,8 +46,10 @@ C4GT DMP 2026
   Project : Helpline104-UI, Angular 4 to Angular 20 + Zard UI migration
   Org     : Piramal Swasthya Management and Research Institute
   Mentors : IIIT Hyderabad, Raj Reddy Center for Technology and Society
-```
 
+NSRCEL Women Startup Program — Foundations of Entrepreneurship
+  Cohort  : Sep 2026, IIM Bangalore
+```
 ---
 
 ## Tech stack
