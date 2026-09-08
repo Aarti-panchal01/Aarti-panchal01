@@ -7,7 +7,7 @@ C4GT DMP '26 Fellow at @PiramalSwasthya · Founder of Khoj · 📍Bengaluru, Ind
 
 <p align="center">
 <a href="https://aarti-panchal.site">Portfolio</a> ·
-<a href="https://linkedin.com/in/aarti-panchal01">LinkedIn</a> ·
+<a href="https://linkedin.com/in/aartipanchal01">LinkedIn</a> ·
 <a href="https://x.com/AartiPanchal_01">X</a> ·
 <a href=https://dev.to/aarti-panchal01>dev.to</a>
 </p>
