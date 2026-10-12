@@ -20,25 +20,6 @@ C4GT DMP '26 Fellow at @PiramalSwasthya · Founder of Khoj · 📍Bengaluru, Ind
 
 ---
 
-## Currently
-
-| | |
-|---|---|
-| 🏥 **C4GT DMP 2026** | Rebuilding [Helpline104-UI](https://github.com/PSMRI/Helpline104-UI-NEXT), the UI for India's 104 health helpline. Angular 4 to Angular 20, ~118 components and 65 services. Mentored by IIIT Hyderabad, Raj Reddy Center for Technology and Society. |
-| 🧠 **[Eka](https://github.com/Aarti-panchal01/eka)** | Lifelong AI companion with four personas and semantic memory. Deployed, with the evaluation harness and its results published. |
-| 🔍 **[Khoj](https://github.com/Aarti-panchal01/khoj-2.0)** | Campus lost and found, live across 20+ Bengaluru campuses at [khojapp.in](https://www.khojapp.in). |
-
----
-
-## Open source
-
-| Organisation | Contribution |
-|---|---|
-| **[Piramal Swasthya (PSMRI)](https://github.com/PSMRI)** | **58 merged PRs** across 5 repositories: Helpline104-UI-NEXT (50), MMU-UI (3), Common-UI (3), Helpline1097-UI, HWC-UI |
-| **[Apicurio](https://github.com/Apicurio)** | **5 merged PRs** into [apicurio-registry](https://github.com/Apicurio/apicurio-registry), a CNCF Sandbox project |
-
----
-
 ## Selected for
 
 ```
