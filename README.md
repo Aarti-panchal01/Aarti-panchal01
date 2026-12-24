@@ -6,10 +6,10 @@ C4GT DMP '26 Fellow at @PiramalSwasthya · Founder of Khoj · 📍Bengaluru, Ind
 </p>
 
 <p align="center">
-<a href="https://aarti-portfolio-v2.vercel.app/">Portfolio</a> ·
+<a href="https://aarti-panchal.site/">Portfolio</a> ·
 <a href="https://linkedin.com/in/aartipanchal01">LinkedIn</a> ·
 <a href="https://x.com/AartiPanchal_01">X</a> ·
-<a href=https://dev.to/aarti-panchal01>dev.to</a>
+<a href="https://dev.to/aarti-panchal01">dev.to</a>
 </p>
 
 <p align="center">
@@ -31,6 +31,20 @@ C4GT DMP 2026
 NSRCEL Women Startup Program — Foundations of Entrepreneurship
   Cohort  : Sep 2026, IIM Bangalore
 ```
+---
+
+## Selected projects
+
+| Project | What it does |
+|---|---|
+| [SahiSlot](https://github.com/Aarti-panchal01/sahislot) | A clinic front desk for Hinglish and Kannada-English callers that cannot make a wrong booking |
+| [Indic booking guard](https://github.com/Aarti-panchal01/indic-booking-guard) | Works out "kal shaam saade chaar baje" in plain code, so a voice agent can't book the wrong slot |
+| [TriageDesk](https://github.com/Aarti-panchal01/triagedesk) | Finds past helpline cases with a similar meaning while the agent types |
+| [mcp-tenant-gate](https://github.com/Aarti-panchal01/mcp-tenant-gate) | A security gateway between AI agents and their tools |
+| [extract-bench](https://github.com/Aarti-panchal01/extract-bench) | A benchmark of six HTML-to-text tools, checked against real pages |
+| [Ahead](https://github.com/Aarti-panchal01/ahead) | A private fitting room for people facing treatment-related hair loss |
+| [Anek](https://github.com/Aarti-panchal01/anek) | Dubs a video into ten Indian languages and flags numbers or names that changed |
+
 ---
 
 ## Tech stack
