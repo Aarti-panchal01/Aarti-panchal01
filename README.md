@@ -6,7 +6,7 @@ C4GT DMP '26 Fellow at @PiramalSwasthya · Open source at Mifos and Headlamp · 
 </p>
 
 <p align="center">
-<a href="https://aarti-panchal.site/">Portfolio</a> ·
+<a href="https://aarrtiiflux.me/">Portfolio</a> ·
 <a href="https://linkedin.com/in/aartipanchal01">LinkedIn</a> ·
 <a href="https://x.com/AartiPanchal_01">X</a> ·
 <a href="https://dev.to/aarti-panchal01">dev.to</a>
@@ -46,7 +46,7 @@ NSRCEL Women Startup Program — Foundations of Entrepreneurship
 
 Building now: **Whose Turn**, which shows whose turn it is on every open pull request, and why.
 
-Everything I've built, semester by semester: [aarti-panchal.site](https://aarti-panchal.site/#journey)
+Everything I've built, semester by semester: [aarrtiiflux.me](https://aarrtiiflux.me/#journey)
 
 ---
 
