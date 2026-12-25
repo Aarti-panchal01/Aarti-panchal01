@@ -2,7 +2,7 @@
 
 <p align="center">
 B.Tech Artificial Intelligence &amp; Machine Learning, PES University EC Campus<br>
-C4GT DMP '26 Fellow at @PiramalSwasthya · Founder of Khoj · 📍Bengaluru, India
+C4GT DMP '26 Fellow at @PiramalSwasthya · Open source at Mifos and Headlamp · 📍Bengaluru, India
 </p>
 
 <p align="center">
@@ -37,13 +37,16 @@ NSRCEL Women Startup Program — Foundations of Entrepreneurship
 
 | Project | What it does |
 |---|---|
-| [SahiSlot](https://github.com/Aarti-panchal01/sahislot) | A clinic front desk for Hinglish and Kannada-English callers that cannot make a wrong booking |
-| [Indic booking guard](https://github.com/Aarti-panchal01/indic-booking-guard) | Works out "kal shaam saade chaar baje" in plain code, so a voice agent can't book the wrong slot |
 | [TriageDesk](https://github.com/Aarti-panchal01/triagedesk) | Finds past helpline cases with a similar meaning while the agent types |
 | [mcp-tenant-gate](https://github.com/Aarti-panchal01/mcp-tenant-gate) | A security gateway between AI agents and their tools |
 | [extract-bench](https://github.com/Aarti-panchal01/extract-bench) | A benchmark of six HTML-to-text tools, checked against real pages |
 | [Ahead](https://github.com/Aarti-panchal01/ahead) | A private fitting room for people facing treatment-related hair loss |
+| [Indic booking guard](https://github.com/Aarti-panchal01/indic-booking-guard) | Works out "kal shaam saade chaar baje" in plain code, so a voice agent can't book the wrong slot |
 | [Anek](https://github.com/Aarti-panchal01/anek) | Dubs a video into ten Indian languages and flags numbers or names that changed |
+
+Building now: **Whose Turn**, which shows whose turn it is on every open pull request, and why.
+
+Everything I've built, semester by semester: [aarti-panchal.site](https://aarti-panchal.site/#journey)
 
 ---
 
