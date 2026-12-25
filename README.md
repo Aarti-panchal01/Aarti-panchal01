@@ -74,10 +74,6 @@ Everything I've built, semester by semester: [aarrtiiflux.me](https://aarrtiiflu
 <img src="https://streak-stats.demolab.com?user=Aarti-panchal01&theme=tokyonight&hide_border=true" />
 </p>
 
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Aarti-panchal01&theme=tokyo-night&hide_border=true" />
-</p>
-
 ---
 
 <p align="center">
